@@ -1,0 +1,24 @@
+<!-- #  GO-Ticket API
+
+Sistem pemesanan tiket bioskop online berskala nasional menggunakan Golang, PostgreSQL, dan JWT.
+
+**Nama Lengkap : Imam Kurniawan
+
+---
+
+##  Fitur
+
+-  Login dengan autentikasi JWT
+-  CRUD Jadwal Tayang
+-  Middleware Authorization
+-  PostgreSQL database + GORM
+-  Validasi input dan error handling
+-  Struktur modular
+
+## Cara Menjalankan
+
+```bash
+go mod tidy
+go run main.go
+
+ -->
